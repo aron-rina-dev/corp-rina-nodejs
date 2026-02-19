@@ -1,0 +1,21 @@
+{
+  "name": "corp-rina-nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aron-rina-dev/corp-rina-nodejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aron-rina-dev/corp-rina-nodejs/issues"
+  },
+  "homepage": "https://github.com/aron-rina-dev/corp-rina-nodejs#readme"
+}
